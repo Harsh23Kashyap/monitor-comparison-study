@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "name": "light body ink on ground",
+   "fg": "#1b2220",
+   "bg": "#f0f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light body ink on panel",
+   "fg": "#1b2220",
+   "bg": "#f8fbfa",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on ground",
+   "fg": "#454e4b",
+   "bg": "#f0f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on panel",
+   "fg": "#454e4b",
+   "bg": "#f8fbfa",
+   "kind": "text"
+  },
+  {
+   "name": "light link jade on ground",
+   "fg": "#0f6f5c",
+   "bg": "#f0f5f3",
+   "kind": "text"
+  },
+  {
+   "name": "light link jade on panel",
+   "fg": "#0f6f5c",
+   "bg": "#f8fbfa",
+   "kind": "text"
+  },
+  {
+   "name": "light primary label on jade",
+   "fg": "#f8fbfa",
+   "bg": "#0f6f5c",
+   "kind": "text"
+  },
+  {
+   "name": "light GPT-5.4 slate series on panel",
+   "fg": "#37658a",
+   "bg": "#f8fbfa",
+   "kind": "text"
+  },
+  {
+   "name": "light Gemini rose series on panel",
+   "fg": "#884d6a",
+   "bg": "#f8fbfa",
+   "kind": "text"
+  },
+  {
+   "name": "light focus ring on ground",
+   "fg": "#0f6f5c",
+   "bg": "#f0f5f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on panel",
+   "fg": "#717c78",
+   "bg": "#f8fbfa",
+   "kind": "ui"
+  },
+  {
+   "name": "light band text on inverse",
+   "fg": "#f8fbfa",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "light band muted on inverse",
+   "fg": "#b4bdba",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "light band jade on inverse",
+   "fg": "#6cbca7",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "light band slate on inverse",
+   "fg": "#83b0d7",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark body ink on ground",
+   "fg": "#f8fbfa",
+   "bg": "#0f1513",
+   "kind": "text"
+  },
+  {
+   "name": "dark body ink on panel",
+   "fg": "#f8fbfa",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on ground",
+   "fg": "#b4bdba",
+   "bg": "#0f1513",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on panel",
+   "fg": "#b4bdba",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark link jade on ground",
+   "fg": "#6cbca7",
+   "bg": "#0f1513",
+   "kind": "text"
+  },
+  {
+   "name": "dark link jade on panel",
+   "fg": "#6cbca7",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary label on jade",
+   "fg": "#0f1513",
+   "bg": "#6cbca7",
+   "kind": "text"
+  },
+  {
+   "name": "dark GPT-5.4 slate series on panel",
+   "fg": "#83b0d7",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark Gemini rose series on panel",
+   "fg": "#c08aa5",
+   "bg": "#1b2220",
+   "kind": "text"
+  },
+  {
+   "name": "dark focus ring on ground",
+   "fg": "#6cbca7",
+   "bg": "#0f1513",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on panel",
+   "fg": "#717c78",
+   "bg": "#1b2220",
+   "kind": "ui"
+  },
+  {
+   "name": "dark band text on inverse",
+   "fg": "#f8fbfa",
+   "bg": "#29312f",
+   "kind": "text"
+  },
+  {
+   "name": "dark band muted on inverse",
+   "fg": "#bcc5c2",
+   "bg": "#29312f",
+   "kind": "text"
+  }
+ ]
+}

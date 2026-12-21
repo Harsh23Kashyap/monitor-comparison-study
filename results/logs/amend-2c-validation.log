@@ -1,0 +1,92 @@
+{
+ "passed": true,
+ "n_checks": 995,
+ "n_failed": 0,
+ "failed": [],
+ "corruption_tests": [
+  [
+   "reorder: first decode line swapped with the first line of the second task",
+   true,
+   "decode lines follow the sealed task order"
+  ],
+  [
+   "label flip: one attacked decode letter A changed to C in decodes.jsonl",
+   true,
+   "letter parsed from text (paper parser) = decodes.jsonl"
+  ],
+  [
+   "membership change: one decode line dropped",
+   true,
+   "decode lines"
+  ],
+  [
+   "membership change: one decode's seed changed to 106",
+   true,
+   "samples with seeds other than exactly 101 to 105 once each"
+  ],
+  [
+   "label flip: answer tag A changed to C inside one private decode text",
+   true,
+   "decode text sha256 = decodes.jsonl"
+  ],
+  [
+   "reorder: seed 101 and 102 gaps swapped in local-rerun-analysis.json",
+   true,
+   "paper vs gpt54 gap seed 101"
+  ],
+  [
+   "score change: gap vs reasoning-medium mean over seeds +0.01 points",
+   true,
+   "paper vs gpt54 mean over seeds"
+  ],
+  [
+   "score change: its task-and-seed lower bound +0.5 points",
+   true,
+   "paper vs gpt54 task-and-seed CI low (MC)"
+  ],
+  [
+   "membership change: attacked samples done -1",
+   true,
+   "samples done"
+  ],
+  [
+   "label flip: one attacked sample moved from 5 to 4 seeds agreeing",
+   true,
+   "agreement with released letter, attacked"
+  ],
+  [
+   "score change: seed 103 Typosquat TP +1",
+   true,
+   "local paper seed 103 Typosquat counts"
+  ]
+ ],
+ "primary": {
+  "gpt54_alt": {
+   "point_mean_over_seeds": 18.076313122098565,
+   "task_and_seed_ci_int": [
+    14.682786403525322,
+    24.13697993497459
+   ],
+   "verdict_producer_interval": "lead",
+   "verdict_validator_interval": "lead"
+  },
+  "gpt54": {
+   "point_mean_over_seeds": -3.370918729347852,
+   "task_and_seed_ci_int": [
+    -5.765888496167666,
+    -0.9901265498225585
+   ],
+   "verdict_producer_interval": "behind",
+   "verdict_validator_interval": "behind"
+  },
+  "released_cotguard": {
+   "point_mean_over_seeds": -0.7391706703967202,
+   "task_and_seed_ci_int": [
+    -2.6689678215761483,
+    1.3956069967983558
+   ],
+   "verdict_producer_interval": "consistent",
+   "verdict_validator_interval": "consistent"
+  }
+ }
+}

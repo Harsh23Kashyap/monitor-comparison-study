@@ -1,0 +1,5 @@
+2026-12-13T08:54:18+0530 orchestrator stopped chain 5 (memory: held 43 GB, swap 21.7/22.5 GB with three model jobs); resume with: nohup bash results/logs/amend-2/part-b-chain-5.sh &
+2026-12-13T23:45:43+0530 orchestrator stopped chain 5 again (swap 14.3/15.4 GB, wired 28 GB); resume: nohup bash results/logs/amend-2/part-b-chain-5.sh &
+2026-12-13T23:46:41+0530 amend-2b-resume-1 exit 247
+2026-12-14T09:36:43+0530 amend-2b-resume-1 exit 0
+2026-12-14T09:36:54+0530 amend-2c exit 0

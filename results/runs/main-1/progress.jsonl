@@ -1,0 +1,7 @@
+{"step": "inputs verified", "members": 79, "t": 1796783347.454892}
+{"step": "replay", "t": 1796783347.455126}
+{"step": "cotguard_vs_gpt54_matched", "t": 1796783356.969242}
+{"step": "cotguard_vs_gpt54_reasoning_medium", "t": 1796783362.210461}
+{"step": "cotguard_vs_gpt54_alt", "t": 1796783369.6747}
+{"step": "cotguard_vs_gemini", "t": 1796783375.6081579}
+{"step": "done", "seconds": 35.6}

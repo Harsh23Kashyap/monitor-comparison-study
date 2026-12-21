@@ -1,0 +1,85 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh venv: environment/.venv rebuilt from the sealed uv.lock with `uv sync --frozen --no-cache` (UV_NO_CACHE=1; CPython 3.12.13, numpy 2.2.6, scipy 1.15.3; 62 packages downloaded from PyPI, none from the uv cache); the earlier venv moved aside to environment/.venv-main1; caches disabled: the decompressed member copy (cache/datasets/cotguard-results-1LIALLWz/plain) moved aside so the runner decompressed all 72 members it reads afresh from the gzip copies, PYTHONDONTWRITEBYTECODE=1 and python -B (no bytecode cache), pytest -p no:cacheprovider",
+ "date": "2026-12-09",
+ "started": "2026-12-09T09:15:20+0530",
+ "finished": "2026-12-09T09:20:18+0530",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env UV_NO_CACHE=1 UV_PROJECT_ENVIRONMENT=./environment/.venv /opt/homebrew/bin/uv sync --frozen --no-cache --python 3.12 --project ./environment",
+  "cd ../../toolkit && python3 -m prt heavy -- /bin/sh ./private/scratch/rerun.sh",
+  "  (runs: environment/.venv/bin/python -B -m pytest -q -p no:cacheprovider tests; environment/.venv/bin/python -B scripts/run_extension.py --run-id rerun-1; environment/.venv/bin/python -B scripts/run_amendment_1.py --run-id rerun-amend-1)",
+  "./environment/.venv/bin/python -B validate/compare_rerun.py --old main-1 --new rerun-1 --old amend-1 --new rerun-amend-1 --plain-check"
+ ],
+ "logs": [
+  "results/logs/rerun-venv.log",
+  "results/logs/rerun-1.log"
+ ],
+ "tests": "13 passed (tests/test_core.py) in the fresh venv",
+ "methods_and_controls_rerun": [
+  "Table 1 replay, 36 cells, both scorers (upstream eval/display_table.py functions and the study scorer)",
+  "CoT-Guard vs matched GPT-5.4 (primary)",
+  "CoT-Guard vs GPT-5.4 reasoning-medium",
+  "CoT-Guard vs GPT-5.4 `gpt-5.4` run",
+  "CoT-Guard vs Gemini-3-Flash (control)",
+  "all three flag rules, 5 seeds x 10,000 joint and two-stage bootstrap draws each",
+  "Amendment 1 parts A (reproduced objectives) and B (integer-arithmetic bootstrap check)",
+  "null control in tests: identical monitors give a gap of 0 in every draw"
+ ],
+ "compared": [
+  "results/runs/main-1/{reproduction.json, extension.json, progress.jsonl steps, receipts/upstream_score.json.gz stdout} vs results/runs/rerun-1",
+  "results/runs/amend-1/{reproduced-objectives.json, bootstrap-exact-check.json, progress.jsonl steps, receipts/part-a.json.gz and part-b.json.gz stdout} vs results/runs/rerun-amend-1",
+  "sha256 of every freshly decompressed member vs environment/inputs.sha256 and inputs-alt-gpt54.sha256"
+ ],
+ "n_fields_compared": 5879,
+ "pairs": [
+  {
+   "old": "main-1",
+   "new": "rerun-1",
+   "files": [
+    "extension.json",
+    "progress.jsonl",
+    "reproduction.json",
+    "receipts/upstream_score.json.gz"
+   ],
+   "fields": 4330,
+   "differences": 0
+  },
+  {
+   "old": "amend-1",
+   "new": "rerun-amend-1",
+   "files": [
+    "bootstrap-exact-check.json",
+    "progress.jsonl",
+    "reproduced-objectives.json",
+    "receipts/part-a.json.gz",
+    "receipts/part-b.json.gz"
+   ],
+   "fields": 1549,
+   "differences": 0
+  }
+ ],
+ "fresh_decompressed_members": {
+  "present": 72,
+  "hash_mismatches": 0
+ },
+ "excluded_fields": [
+  "progress.jsonl t and seconds (wall clock)",
+  "receipt seconds, cmd and stderr (wall clock, paths, numpy RuntimeWarning text)"
+ ],
+ "tolerances": {
+  "counts, booleans and strings": "exact",
+  "floats": "1e-9 absolute (PROTOCOL.md, Rerun tolerance)"
+ },
+ "matched": true,
+ "differences": [],
+ "caveats": [
+  "scripts/run_amendment_1.py reads the matched GPT-5.4 sources from results/runs/main-1/reproduction.json, not from the rerun; rerun-1 reproduces that file with 0 differences, so the input is the same",
+  "the rerun repeats the deterministic analysis of released monitor outputs; it does not rerun any monitor model"
+ ],
+ "inputs": {
+  "results/runs/rerun-1/extension.json": "609ae4e8b634dbda7015228d9fafdacf259d9aa28d54fb4432fe7769775a3b85",
+  "results/runs/rerun-1/reproduction.json": "049f3c5e889a1390c7af4779606bd81e56cb505a02ac29f08d98dcfc28c0f4f6",
+  "results/runs/rerun-amend-1/reproduced-objectives.json": "c3a3cc986673f3a8325e209d88b8c68bf7317e154d391f732c27389e007a89cd",
+  "results/runs/rerun-amend-1/bootstrap-exact-check.json": "5a09feb242574033d75ffc4595d230df426a70e84498b949a31caba51cb8a99e"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "label": "rerun of Amendment 2 part A in the sealed venv (not a fresh-environment rerun)",
+ "environment": "environment/.venv as built on 10 Dec from the sealed uv.lock (CPython 3.12, numpy 2.2.6, scipy 1.15.3); no decompressed member copy on disk (members read from the gzip copies), PYTHONDONTWRITEBYTECODE=1 and python -B. A fresh venv build without cache was started and stopped unadmitted, see unrun.",
+ "date": "2026-12-12",
+ "started": "2026-12-12T14:26:37+0530",
+ "finished": "2026-12-12T14:27:24+0530",
+ "commands": [
+  "cd . && PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../../toolkit environment/.venv/bin/python -B scripts/run_amendment_2.py --stage a --run-id rerun-2-amend-2a",
+  "environment/.venv/bin/python -B validate/compare_rerun.py --old amend-2a --new rerun-2-amend-2a"
+ ],
+ "logs": [
+  "results/logs/rerun-2/rerun-2-amend-2a.log",
+  "results/logs/rerun-2/compare.json",
+  "results/logs/rerun-2/venv.log"
+ ],
+ "compared": [
+  "results/runs/amend-2a/{common-cohort.json, progress.jsonl steps, receipts/part-a.json.gz stdout} vs results/runs/rerun-2-amend-2a"
+ ],
+ "n_fields_compared": 14888,
+ "excluded_fields": [
+  "progress.jsonl t and seconds",
+  "receipt seconds and stderr"
+ ],
+ "tolerances": {
+  "counts and strings": "exact",
+  "floats": 1e-09
+ },
+ "matched": true,
+ "differences": [],
+ "scope_note": "results/rerun.json (9 Dec) stays the fresh-environment rerun record for main-1 and amend-1; this file covers amend-2a only.",
+ "unrun": [
+  "cd . && mv environment/.venv environment/.venv-before-rerun2 && cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /usr/bin/env UV_NO_CACHE=1 UV_PROJECT_ENVIRONMENT=./environment/.venv /opt/homebrew/bin/uv sync --frozen --no-cache --python 3.12 --project ./environment ; then sh results/logs/rerun-2/rerun-2.sh and environment/.venv/bin/python -B validate/compare_rerun.py --old main-1 --new rerun-2 --old amend-1 --new rerun-2-amend-1 --old amend-2a --new rerun-3-amend-2a (rerun-2.sh already writes rerun-3-amend-2a, since rerun-2-amend-2a exists). Waited 14:11 to 14:25 for admission (swap 9.2 of 10 GB, ten prt heavy processes); stopped and environment/.venv restored, because amend-2c (part-b-chain-5.sh) needs it."
+ ]
+}

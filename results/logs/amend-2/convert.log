@@ -1,0 +1,8 @@
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+model-00001-of-00004.safetensors: done
+model-00002-of-00004.safetensors: done
+model-00003-of-00004.safetensors: done
+model-00004-of-00004.safetensors: done
+{"tensors": 398, "params": 4022468096, "max_rel_err": 0.0038910505827516317, "non_float32": [], "max_rel_err_bound": 0.001953125, "ok": false}
+conversion check failed

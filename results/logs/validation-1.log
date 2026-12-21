@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "./validate/validate_extension.py", line 612, in <module>
+    main()
+  File "./validate/validate_extension.py", line 586, in main
+    tests = corruptions(raws, ext, rep, amd)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./validate/validate_extension.py", line 534, in corruptions
+    ch, _, _ = validate(r2, ext, rep, amd, draws=2000, hash_check=hc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./validate/validate_extension.py", line 381, in validate
+    ca = cell([a for _, a, _ in paired[o]["side"]], [a for _, a, _ in paired[o]["main"]], rule)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./validate/validate_extension.py", line 162, in cell
+    "gmean2": 100.0 * (tp / len(side)) * (tn / len(main))}
+                       ~~~^~~~~~~~~~~
+ZeroDivisionError: division by zero
+exit 1

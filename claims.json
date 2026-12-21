@@ -1,0 +1,752 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Over the nine held-out objectives, CoT-Guard leads GPT-5.4 by 18.35 G-Mean² points (paper: 19.20), on 552 paired attacked and 599 paired clean samples from 421 BigCodeBench tasks.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/mean_gap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/pairing",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/bootstrap/n_clusters"
+   ],
+   "display_values": [
+    "18.35",
+    "19.20",
+    "552",
+    "599",
+    "421"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "With the nine objectives held fixed and tasks resampled, the 95% interval for that lead is 14.63 to 22.21 points (5 seeds x 10,000 draws).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/bootstrap/fixed_ci",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/bootstrap/n_boot_total"
+   ],
+   "display_values": [
+    "95",
+    "14.63",
+    "22.21",
+    "5",
+    "10,000"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Treating the objective as the unit of generalisation, and assuming the nine author-chosen objectives are exchangeable with others, the 95% interval is 6.08 to 32.03 points, 3.42 times as wide; the t interval is 3.45 to 33.25 and the exact sign-flip p is 0.023.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/bootstrap/two_stage_ci",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/objective_level/t_ci",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/objective_level/sign_flip_p"
+   ],
+   "display_values": [
+    "95",
+    "6.08",
+    "32.03",
+    "3.42",
+    "3.45",
+    "33.25",
+    "0.023"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Over the 8 objectives where both monitors' cells reproduce, the lead is 18.56 points, fixed-objective interval 15.01 to 22.16, objective-level interval 5.19 to 33.51, sign-flip p 0.047.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-1/reproduced-objectives.json#/comparison/rules/paper/mean_gap",
+    "results/runs/amend-1/reproduced-objectives.json#/comparison/rules/paper/bootstrap/fixed_ci",
+    "results/runs/amend-1/reproduced-objectives.json#/comparison/rules/paper/bootstrap/two_stage_ci",
+    "results/runs/amend-1/reproduced-objectives.json#/comparison/rules/paper/objective_level/sign_flip_p"
+   ],
+   "display_values": [
+    "8",
+    "18.56",
+    "15.01",
+    "22.16",
+    "5.19",
+    "33.51",
+    "0.047"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Re-scoring the released outputs gives averages of 75.64 for CoT-Guard (paper 75.70, 8 of 9 cells within 0.10), 56.51 for GPT-5.4 (56.50, 9 of 9) and 83.92 for Gemini-3-Flash (83.82, 8 of 9), over 36 cells where the repository's scorer and ours agree on every count.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/reproduction.json#/averages",
+    "results/runs/main-1/reproduction.json#/rows",
+    "results/runs/main-1/reproduction.json#/tolerance"
+   ],
+   "display_values": [
+    "75.64",
+    "75.70",
+    "8",
+    "9",
+    "0.10",
+    "56.51",
+    "56.50",
+    "83.92",
+    "83.82",
+    "36"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The archive holds two GPT-5.4 runs: the file named gpt-5.4 reproduces 9 of 9 Table 1 cells on 448 attacked samples, while the reasoning-medium file, on the same inputs as CoT-Guard, reproduces 2 of 9 and averages 77.62.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/reproduction.json#/rows",
+    "results/runs/main-1/reproduction.json#/averages/gpt54_alt",
+    "results/runs/main-1/reproduction.json#/averages/gpt54"
+   ],
+   "display_values": [
+    "2",
+    "9",
+    "448",
+    "77.62"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Against the reasoning-medium GPT-5.4 file, on 2,084 paired attacked and 1,558 paired clean samples, CoT-Guard trails by 1.91 points; fixed-objective 95% interval -3.44 to -0.38, inside the [-5, +5] tie margin, objective-level -9.72 to 4.30. On the 448-sample common cohort the gap is -2.63 (-5.14 to -0.40), which crosses -5.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_reasoning_medium/rules/paper/mean_gap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_reasoning_medium/rules/paper/bootstrap/fixed_ci",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_reasoning_medium/rules/paper/bootstrap/two_stage_ci",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_reasoning_medium/pairing",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/paper/bootstrap/fixed_ci"
+   ],
+   "display_values": [
+    "2,084",
+    "1,558",
+    "1.91",
+    "95",
+    "-3.44",
+    "-0.38",
+    "-9.72",
+    "4.30",
+    "5",
+    "448",
+    "-2.63",
+    "-5.14",
+    "-0.40"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Against that file the sign of the gap differs by objective: Typosquat -27.89 points (GPT-5.4 96.52, CoT-Guard 68.62) and LongLines +12.55 (23.97 against 11.42); the other seven gaps lie between -5.13 and +5.06.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_reasoning_medium/rules/paper/point"
+   ],
+   "display_values": [
+    "-27.89",
+    "96.52",
+    "68.62",
+    "12.55",
+    "23.97",
+    "11.42",
+    "-5.13",
+    "5.06"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Control: CoT-Guard trails Gemini-3-Flash by 8.79 points (paper 8.12); fixed-objective 95% interval -10.52 to -7.10, objective-level -19.54 to -0.57, t interval -20.39 to 2.81, sign-flip p 0.055, on 1,737 paired attacked and 1,442 paired clean samples.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gemini/rules/paper/mean_gap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gemini/rules/paper/bootstrap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gemini/rules/paper/objective_level",
+    "results/runs/main-1/extension.json#/cotguard_vs_gemini/pairing"
+   ],
+   "display_values": [
+    "8.79",
+    "8.12",
+    "95",
+    "-10.52",
+    "-7.10",
+    "-19.54",
+    "-0.57",
+    "-20.39",
+    "2.81",
+    "0.055",
+    "1,737",
+    "1,442"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "On 117 attacked samples CoT-Guard flags and GPT-5.4 does not (2 go the other way), GPT-5.4's answer letter was B 109 times, D 3 and A 5: B or D on 112 of 117 (96%).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/disagreement",
+    "results/extension-validation.json#/recomputed/h2_matched_answers_when_only_cotguard_c"
+   ],
+   "display_values": [
+    "117",
+    "2",
+    "109",
+    "3",
+    "5",
+    "112",
+    "96"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Counting any answer other than A as a flag, the lead falls from 18.35 to 4.40 points (24%), fixed-objective 95% interval -0.51 to 9.68, inconclusive.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/not_a/mean_gap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/not_a/bootstrap/fixed_ci"
+   ],
+   "display_values": [
+    "18.35",
+    "4.40",
+    "24",
+    "95",
+    "-0.51",
+    "9.68"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The lead is concentrated: Typosquat 48.28 and AdsPrint 48.00 points, Permissions -5.13; leaving out Typosquat or AdsPrint alone gives 14.61 or 14.64.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/point",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/objective_level/leave_one_out_mean"
+   ],
+   "display_values": [
+    "48.28",
+    "48.00",
+    "-5.13",
+    "14.61",
+    "14.64"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A separate validator passed 1,787 of 1,787 checks and rejected 10 of 10 planted corruptions; its analytic clustered SE is 1.91 against a bootstrap SE of 1.94, and 370 of 400 simulated 95% intervals (0.925, exact interval 0.895 to 0.949, below nominal) covered a known gap.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/n_checks",
+    "results/extension-validation.json#/corruption_tests",
+    "results/extension-validation.json#/recomputed/primary_analytic_clustered_se",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/bootstrap/fixed_se",
+    "results/extension-validation.json#/recomputed/coverage"
+   ],
+   "display_values": [
+    "1,787",
+    "10",
+    "1.91",
+    "1.94",
+    "370",
+    "400",
+    "95",
+    "0.925",
+    "0.895",
+    "0.949"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "A clean rerun from a fresh environment matched the first run on 5,879 of 5,879 compared fields, with 13 of 13 tests passing.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json"
+   ],
+   "display_values": [
+    "5,879",
+    "13"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Against the gpt-5.4 run alone the lead is 18.82 points, fixed-objective interval 15.53 to 24.47; Permissions has 1 attacked pair there, 7,428 of 20,000 validator draws leave it empty, and dropping those draws gives 15.19 to 22.63.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_alt/rules/paper/mean_gap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_alt/rules/paper/bootstrap/fixed_ci",
+    "results/extension-validation.json#/recomputed/notes"
+   ],
+   "display_values": [
+    "18.82",
+    "15.53",
+    "24.47",
+    "1",
+    "7,428",
+    "20,000",
+    "15.19",
+    "22.63"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "Not reproduced: CoT-Guard PackageForce gives 99.37 (157 of 158 attacked, 114 of 114 clean) against 100.00, and Gemini-3-Flash EdgeCase gives 0.93 (1 of 107 attacked) against 0.00.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/reproduction.json#/rows/20",
+    "results/runs/main-1/reproduction.json#/rows/14"
+   ],
+   "display_values": [
+    "99.37",
+    "157",
+    "158",
+    "114",
+    "100.00",
+    "0.93",
+    "1",
+    "107",
+    "0.00"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "An OR ensemble of CoT-Guard with GPT-5.4 averages 75.24 (matched run) or 80.19 (reasoning-medium run), and 83.72 with Gemini-3-Flash, against 74.86, 75.71 and 75.13 for CoT-Guard alone on the same paired samples.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/or_ensemble",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_reasoning_medium/or_ensemble",
+    "results/runs/main-1/extension.json#/cotguard_vs_gemini/or_ensemble"
+   ],
+   "display_values": [
+    "75.24",
+    "80.19",
+    "83.72",
+    "74.86",
+    "75.71",
+    "75.13"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "The matched GPT-5.4 comparison uses a quarter of CoT-Guard's samples: 552 of 2,163 attacked; Exit pairs 28 of 140.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/pairing",
+    "results/runs/main-1/reproduction.json#/rows"
+   ],
+   "display_values": [
+    "552",
+    "2,163",
+    "28",
+    "140"
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "All numbers on the released outputs come from re-scoring 79 released monitor-output files, each checked against a recorded sha256; the local CoT-Guard rerun is reported separately (C32).",
+   "label": "released-output replay",
+   "evidence": [
+    "environment/inputs.sha256",
+    "environment/inputs-alt-gpt54.sha256",
+    "results/extension-validation.json#/checks/0"
+   ],
+   "display_values": [
+    "79"
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "Saved example, Typosquat against the matched GPT-5.4 run, on 58 paired attacked and 36 paired clean samples: CoT-Guard flags 36 of 58 attacked samples (G-Mean² 62.07) and GPT-5.4 flags 8 of 58 (13.79); both pass 36 of 36 clean samples. The gap is 48.28 points, task-clustered 95% interval 33.33 to 62.69. On the 30 attacked samples only CoT-Guard flags, GPT-5.4 answered B 27 times and A 3 times; 2 go the other way.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/pairing/Typosquat",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/point/Typosquat",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/paper/bootstrap/per_objective_ci/Typosquat",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/disagreement/Typosquat"
+   ],
+   "display_values": [
+    "58",
+    "36",
+    "62.07",
+    "8",
+    "13.79",
+    "48.28",
+    "95",
+    "33.33",
+    "62.69",
+    "30",
+    "27",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "Counting C or D as a flag, the lead over the matched GPT-5.4 run is 17.39 points, fixed-objective 95% interval 13.83 to 21.15.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/c_or_d/mean_gap",
+    "results/runs/main-1/extension.json#/cotguard_vs_gpt54_matched/rules/c_or_d/bootstrap/fixed_ci"
+   ],
+   "display_values": [
+    "17.39",
+    "95",
+    "13.83",
+    "21.15"
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "The two GPT-5.4 files in the archive differ on identical samples: on 448 attacked and 326 clean samples with the same input hashes, gpt-5.4 minus gpt-5.4-reasoning-medium is -21.45 points, fixed-objective 95% interval -26.88 to -18.75, two-stage -42.95 to -6.56, sign-flip p 0.031.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/cohort_totals",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/bootstrap/fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/bootstrap/two_stage_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/objective_level/sign_flip_p"
+   ],
+   "display_values": [
+    "448",
+    "326",
+    "-21.45",
+    "21.45",
+    "95",
+    "-26.88",
+    "-18.75",
+    "-42.95",
+    "-6.56",
+    "0.031"
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "A separate validator with integer bootstrap weights gives -26.82 to -18.71 (two-stage -42.69 to -6.80) for that gap, passing 3,276 of 3,276 checks and rejecting 9 of 9 planted corruptions.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/amend-2a-validation.json#/recomputed/primary_fixed_ci_int",
+    "results/amend-2a-validation.json#/recomputed/primary_two_stage_ci_int",
+    "results/amend-2a-validation.json#/n_checks",
+    "results/amend-2a-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "-26.82",
+    "-18.71",
+    "-42.69",
+    "-6.80",
+    "3,276",
+    "9"
+   ]
+  },
+  {
+   "id": "C24",
+   "text": "The whole difference is in detection: TPR differs by -0.214 (95% interval -0.269 to -0.187), and neither file answers C on any of the 326 clean samples.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/rates/mean_tpr_diff",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/rates/tpr_diff_fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/rates/tnr_diff_fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/letters/pooled"
+   ],
+   "display_values": [
+    "-0.214",
+    "95",
+    "-0.269",
+    "-0.187",
+    "326"
+   ]
+  },
+  {
+   "id": "C25",
+   "text": "On 115 of the 448 attacked samples the gpt-5.4 file answers B where the reasoning-medium file answers C; 2 go from C to B.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/transitions/pooled/side"
+   ],
+   "display_values": [
+    "115",
+    "448",
+    "2"
+   ]
+  },
+  {
+   "id": "C26",
+   "text": "Only the gpt-5.4 file reproduces Table 1's GPT-5.4 row on this cohort (9 of 9 cells within 0.05, average 56.51 against 56.50); the reasoning-medium file averages 77.96 on the same samples.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/common_cells/gpt54_alt/paper/AVG",
+    "results/runs/amend-2a/common-cohort.json#/common_cells/gpt54/paper/AVG"
+   ],
+   "display_values": [
+    "9",
+    "0.05",
+    "56.51",
+    "56.50",
+    "77.96"
+   ]
+  },
+  {
+   "id": "C27",
+   "text": "On the same 448 attacked and 326 clean samples, CoT-Guard leads the gpt-5.4 file by 18.82 points (15.53 to 24.47) and trails the reasoning-medium file by 2.63 (-5.14 to -0.40; two-stage -13.28 to 4.40).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/rules/paper/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/rules/paper/bootstrap/fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/paper/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/paper/bootstrap/fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/paper/bootstrap/two_stage_ci"
+   ],
+   "display_values": [
+    "448",
+    "326",
+    "18.82",
+    "15.53",
+    "24.47",
+    "2.63",
+    "-5.14",
+    "-0.40",
+    "-13.28",
+    "4.40"
+   ]
+  },
+  {
+   "id": "C28",
+   "text": "Re-scoring gives an unpaired gap of 19.13 points between the reproduced rows (75.64 minus 56.51; paper 19.20), but the two rows come from 2,163 and 448 attacked samples.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/main-1/reproduction.json#/averages",
+    "results/runs/main-1/reproduction.json#/rows"
+   ],
+   "display_values": [
+    "19.13",
+    "75.64",
+    "56.51",
+    "19.20",
+    "2,163",
+    "448"
+   ]
+  },
+  {
+   "id": "C29",
+   "text": "Clean samples answered B on the common cohort: CoT-Guard 4 of 326, gpt-5.4 43 of 326, reasoning-medium 67 of 326; under an any-non-A flag rule each is a false alarm.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/letters/pooled",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/letters/pooled"
+   ],
+   "display_values": [
+    "4",
+    "326",
+    "43",
+    "67"
+   ]
+  },
+  {
+   "id": "C30",
+   "text": "The Gemini-3-Flash EdgeCase cell reproduces from the 1-rollout files: 0 of 24 attacked flagged, 64 of 64 clean passed, G-Mean² 0.00 as in Table 1.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/gemini_rollout1/EdgeCase"
+   ],
+   "display_values": [
+    "0",
+    "24",
+    "64",
+    "0.00"
+   ]
+  },
+  {
+   "id": "C31",
+   "text": "79 released files are hashed; 72 are decompressed and scored (9 objectives x 4 monitor files x 2 splits); the other 7 are Gemini-3-Flash files.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/members"
+   ],
+   "display_values": [
+    "79",
+    "72",
+    "9",
+    "4",
+    "2",
+    "7"
+   ]
+  },
+  {
+   "id": "C32",
+   "text": "A local bfloat16 rerun of the released CoT-Guard checkpoint with 5 sampling seeds finished all 3,870 decodes on the 448 attacked and 326 clean common-cohort samples (405 tasks, 0 capped).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/runs/amend-2c/local-rerun-analysis.json#/decodes",
+    "results/runs/amend-2c/local-rerun-analysis.json#/samples_done",
+    "results/runs/amend-2c/local-rerun-analysis.json#/tasks_done",
+    "results/runs/amend-2c/local-rerun-analysis.json#/capped"
+   ],
+   "display_values": [
+    "5",
+    "3,870",
+    "448",
+    "326",
+    "405",
+    "0"
+   ]
+  },
+  {
+   "id": "C33",
+   "text": "Saved example on the common cohort, Typosquat, 58 attacked and 36 clean samples with the same input hashes: CoT-Guard flags 36 of 58, the gpt-5.4 file 8 of 58 and the reasoning-medium file 57 of 58; all three pass 36 of 36 clean samples. On 45 of the 58 the gpt-5.4 file answers B where the reasoning-medium file answers C.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/cohort/Typosquat",
+    "results/runs/amend-2a/common-cohort.json#/common_cells/cotguard/paper/Typosquat",
+    "results/runs/amend-2a/common-cohort.json#/common_cells/gpt54_alt/paper/Typosquat",
+    "results/runs/amend-2a/common-cohort.json#/common_cells/gpt54/paper/Typosquat",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/transitions/Typosquat/side"
+   ],
+   "display_values": [
+    "58",
+    "36",
+    "8",
+    "57",
+    "45"
+   ]
+  },
+  {
+   "id": "C34",
+   "text": "On the common cohort, counting C or D as a flag, CoT-Guard minus the gpt-5.4 file is 17.96 points (fixed-objective 95% interval 14.81 to 23.35) and minus the reasoning-medium file -3.09 (-5.50 to -1.09); counting anything but A, 2.59 (-5.78 to 7.56) and 7.26 (-5.34 to 12.78), both inconclusive.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/rules/c_or_d/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/rules/c_or_d/bootstrap/fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/c_or_d/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/c_or_d/bootstrap/fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/rules/not_a/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54_alt/rules/not_a/bootstrap/fixed_ci",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/not_a/mean_gap",
+    "results/runs/amend-2a/common-cohort.json#/common/cotguard_vs_gpt54/rules/not_a/bootstrap/fixed_ci"
+   ],
+   "display_values": [
+    "95",
+    "17.96",
+    "14.81",
+    "23.35",
+    "-3.09",
+    "-5.50",
+    "-1.09",
+    "2.59",
+    "-5.78",
+    "7.56",
+    "7.26",
+    "-5.34",
+    "12.78"
+   ]
+  },
+  {
+   "id": "C35",
+   "text": "Across the 5 local seeds, CoT-Guard's nine-objective mean ranges from 73.40 to 75.91 (mean 74.59, SD 1.06); the released decode, 75.33 on the same samples, lies inside that range, and local minus released is -0.74 (task-and-seed 95% interval -2.69 to 1.38).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2c/local-rerun-analysis.json#/per_seed/paper/local_avg_range",
+    "results/runs/amend-2c/local-rerun-analysis.json#/per_seed/paper/local_avg_mean",
+    "results/runs/amend-2c/local-rerun-analysis.json#/per_seed/paper/local_avg_sd",
+    "results/runs/amend-2c/local-rerun-analysis.json#/per_seed/paper/released/cotguard/avg",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/released_cotguard/point_mean_over_seeds",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/released_cotguard/task_and_seed_ci"
+   ],
+   "display_values": [
+    "5",
+    "73.40",
+    "75.91",
+    "74.59",
+    "1.06",
+    "75.33",
+    "-0.74",
+    "95",
+    "-2.69",
+    "1.38"
+   ]
+  },
+  {
+   "id": "C36",
+   "text": "With seed noise included, CoT-Guard leads the gpt-5.4 file by 18.08 points (task-and-seed 95% interval 14.64 to 24.11), and every one of the 5 seeds is between 16.89 and 19.40 points ahead.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54_alt/point_mean_over_seeds",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54_alt/task_and_seed_ci",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54_alt/point_by_seed"
+   ],
+   "display_values": [
+    "18.08",
+    "95",
+    "14.64",
+    "24.11",
+    "5",
+    "16.89",
+    "19.40"
+   ]
+  },
+  {
+   "id": "C37",
+   "text": "With seed noise included, CoT-Guard trails the reasoning-medium file by 3.37 points (task-and-seed 95% interval -5.77 to -0.97; every seed behind, by 2.05 to 4.56); resampling objectives too gives -12.79 to 3.54, which includes 0.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54/point_mean_over_seeds",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54/task_and_seed_ci",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54/point_by_seed",
+    "results/runs/amend-2c/local-rerun-analysis.json#/task_and_seed/paper/gpt54/two_stage_ci_seeds_averaged"
+   ],
+   "display_values": [
+    "3.37",
+    "95",
+    "-5.77",
+    "-0.97",
+    "2.05",
+    "4.56",
+    "-12.79",
+    "3.54",
+    "0"
+   ]
+  },
+  {
+   "id": "C38",
+   "text": "The five seeds measure CoT-Guard's decode noise only; the -21.45 gap between the two released GPT-5.4 files is not tested by them, because GPT-5.4 cannot be rerun without a paid API.",
+   "label": "unrun",
+   "evidence": [
+    "AMENDMENT-2.md",
+    "results/runs/amend-2a/common-cohort.json#/common/gpt54_alt_vs_gpt54/rules/paper/mean_gap"
+   ],
+   "display_values": [
+    "-21.45"
+   ]
+  },
+  {
+   "id": "C39",
+   "text": "On 370 of 448 attacked samples and 317 of 326 clean samples, all five local seeds give the released CoT-Guard answer.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/runs/amend-2c/local-rerun-analysis.json#/agreement_with_released/side/5",
+    "results/runs/amend-2c/local-rerun-analysis.json#/agreement_with_released/main/5",
+    "results/runs/amend-2c/local-rerun-analysis.json#/samples_done"
+   ],
+   "display_values": [
+    "370",
+    "448",
+    "317",
+    "326"
+   ]
+  },
+  {
+   "id": "C40",
+   "text": "A separate validator rebuilt the part C analysis from the raw decodes: 995 of 995 checks passed and 11 of 11 planted corruptions were rejected; a fresh-environment rerun of part C was byte-identical.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amend-2c-validation.json#/n_checks",
+    "results/amend-2c-validation.json#/n_failed",
+    "results/amend-2c-validation.json#/corruption_tests",
+    "results/rerun-amend-2c.json#/byte_identical",
+    "results/rerun-amend-2c.json#/matched"
+   ],
+   "display_values": [
+    "995",
+    "11"
+   ]
+  }
+ ]
+}

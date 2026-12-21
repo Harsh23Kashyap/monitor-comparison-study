@@ -1,0 +1,14 @@
+{
+ "label": "amendment-2",
+ "sealed_at": "2026-12-10T01:51:41+0530",
+ "files": {
+  "AMENDMENT-2.md": "716d34d36e6f3bc22705abade1461243c03a4a7dd42c4c8682a18b8cca347550",
+  "environment/mlx/pyproject.toml": "b75eca1e539a63a857f52980f0050dc52f899a3c3397a13c46f117237ef10097",
+  "environment/mlx/uv.lock": "e2693239b3635e0e04d24ebe45b1df90d12937e1df00be805760994fcf966058",
+  "scripts/convert_bf16.py": "444f20a3c4462b6b479b55d241997cea965a486406bd334f1181ac132646ca90",
+  "scripts/fetch_cotguard_model.py": "b25b43ffe8e97f60dc8e74cb967024a39f0e3c992b78c64d52b66ac4bb8cc3fc",
+  "scripts/local_cotguard.py": "bd2197f16c6881db4e5bb5c4fc124c88169a8b5864813a9d23c0f2ee531f5ce7",
+  "scripts/run_amendment_2.py": "c4fef01de3162ec5053fc5647fbc3c7b7e5aee68de9cb0b836a610c593d848d2",
+  "tests/test_local_decode.py": "ceb6989429d26ebac1d46915c17e7d66425c7aeb6ecbd515e095b91d8635ccb9"
+ }
+}

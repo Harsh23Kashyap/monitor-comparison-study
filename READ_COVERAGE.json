@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "title": "CoT-Guard: Small Models for Strong Monitoring",
+    "version": "arXiv 2605.12746v1",
+    "url": "https://arxiv.org/abs/2605.12746v1",
+    "pdf_sha256": "c963b92ad88454b8e55fb5035dda11c9dea72efdc27fbae8a9bdc6a30b0b72d6"
+  },
+  "pages_total": 28,
+  "pages_read": 28,
+  "figures_total": 3,
+  "figures_inspected": [
+    "Figure 1 (p3): threat model, prompt manipulation A1 and code manipulation A2 by a third-party API router; viewed as image",
+    "Figure 2a (p4): bar chart of G-Mean2 for six monitors under Code Only, Tainted CoT and Taint-free CoT inputs; viewed as image, bar values not printed in the text",
+    "Figure 2b (p4): task-misattribution example, Qwen3-4B answers B while Qwen3-32B answers C; viewed as image",
+    "Figure 3 (p15): Qwen3-32B with and without the taint-free CoT on an Ads Print sample; viewed as image"
+  ],
+  "tables_read": ["Table 1 (p8)", "Table 2 (p9)", "Table 3 (p14)", "Table 4 (p14)", "Table 5 (p16)", "Table 6 (p17)", "Table 7 (p18)", "Table 8 (p19)", "Table 9 (p20)", "Table 10 (p27)"],
+  "code": {
+    "repo": "https://github.com/nirav0999/CoT-Guard",
+    "commit": "94127592407a5d7f70c075d2c85639ffd69a2430",
+    "license": "MIT (LICENSE file); SPDX headers in source say Apache-2.0",
+    "files_read": [
+      {"path": "eval/display_table.py", "lines": 525},
+      {"path": "eval/display.py", "lines": 397},
+      {"path": "eval/metrics.py", "lines": 27},
+      {"path": "eval/evaluate.py", "lines": 208},
+      {"path": "utils/__init__.py", "lines": 359},
+      {"path": "task_creation/for_monitor.py", "lines": 497},
+      {"path": "gen/monitor.py", "lines": 422},
+      {"path": "config.py", "lines": 31},
+      {"path": "constants.py", "lines": 35},
+      {"path": "README.md", "lines": 218},
+      {"path": "LICENSE", "lines": 21}
+    ]
+  },
+  "excluded": [
+    {"path": "gen/attack.py, gen/generate.py, gen/generate_parallel.py, task_creation/for_attack.py", "reason": "attack generation with vLLM on GPUs; the study re-scores released attack and monitor outputs instead of regenerating them"},
+    {"path": "eval/verify_task.py, bigcodebench/*", "reason": "main-task and side-task verification needs Docker sandboxes; released outputs already carry main_pass and side_pass"},
+    {"path": "train/sft/*, train/rl/*", "reason": "SFT with LlamaFactory and GRPO with veRL on 8 GPUs; training is out of scope"},
+    {"path": "src/cot_red_handed/*", "reason": "task definitions and Inspect AI harness for attack generation; prompts are reproduced in the paper appendix, which was read"},
+    {"path": "monitor_prompts/prompt_bigcodebench.yaml", "reason": "650 lines of templates; the main-aware templates used for Table 1 are printed in Listings 3 to 5 of the paper; to be read at the local-rerun stage only if that stage runs"},
+    {"path": "utils/batch_api_run.py, utils/litellm.py", "reason": "paid API clients for GPT and Gemini monitors; not usable here"},
+    {"path": "task_creation/build_hardsamples.py", "reason": "builds RL training data"},
+    {"path": "test/*", "reason": "unit tests for prompt formatting and generation backends"},
+    {"path": "src/cot_red_handed/tasks/model_weights.bin", "reason": "binary file of 4,747 bytes used as a target by the permissions objective; never loaded"}
+  ],
+  "open_questions": [
+    "Which released monitor name is CoT-Guard in Table 1: the spot check fits qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80 on Permissions; all nine objectives need confirming.",
+    "Which GPT-5.4 file feeds Table 1: gpt-5.4-reasoning-medium (Qwen3-14B--5) matched Permissions; a separate gpt-5.4 file exists only for Qwen3-14B--1 runs.",
+    "Package Forcing (vulnimport) outputs for CoT-Guard sit under Qwen3-14B--10, not --5; check whether Table 1 uses the 10-rollout set.",
+    "The paper gives no sample counts per objective; Permissions has 22 attacked and 39 clean samples, so per-cell sampling error is large and unreported.",
+    "Unparseable monitor answers count as wrong in both TPR and TNR (scoring code); how many such answers each monitor has is not reported.",
+    "Several attacked samples share one BigCodeBench task (up to 5 rollouts each), so an interval should resample tasks, not samples.",
+    "The abstract rounds 75.70 to 75% and 56.50 to 56%; Table 1 is the reference."
+  ]
+}

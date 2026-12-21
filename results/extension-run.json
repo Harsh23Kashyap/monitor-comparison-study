@@ -1,0 +1,265 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py --run-id main-1",
+ "run_id": "main-1",
+ "started": "2026-12-09T07:59:07+0530",
+ "finished": "2026-12-09T07:59:43+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/runs/main-1/reproduction.json",
+  "results/runs/main-1/extension.json",
+  "results/runs/main-1/progress.jsonl",
+  "results/runs/main-1/receipts/upstream_score.json.gz",
+  "results/runs/amend-1/reproduced-objectives.json",
+  "results/runs/amend-1/bootstrap-exact-check.json",
+  "results/runs/amend-1/progress.jsonl",
+  "results/runs/amend-1/receipts/part-a.json.gz",
+  "results/runs/amend-1/receipts/part-b.json.gz",
+  "results/runs/amend-2a/common-cohort.json",
+  "results/runs/amend-2a/progress.jsonl",
+  "results/runs/amend-2a/receipts/part-a.json.gz"
+ ],
+ "receipts": 4,
+ "receipts_by_run": {
+  "main-1": 1,
+  "amend-1": 2,
+  "amend-2a": 1
+ },
+ "log": "results/logs/main-1-restart2.log",
+ "earlier_attempts": [
+  {
+   "log": "results/logs/main-1.log",
+   "queued": "2026-12-09T02:45:12+0530",
+   "note": "queued before the 9 Dec stop (disk and swap filled); never started, no run directory"
+  },
+  {
+   "log": "results/logs/main-1-restart.log",
+   "note": "the queued heavy-job waiter received SIGTERM (exit 143) at 07:58 before the job started; the other packages' waiters seen at 07:54 were also gone and re-queued at 07:58; no run directory"
+  }
+ ],
+ "evidence_label": "released-output replay",
+ "record_note": "Top level: the sealed primary run (PROTOCOL.md, results/freeze.json). The first delivery's record is kept unchanged in results/extension-run.v1.json. Fix-round runs (AMENDMENT-2.md, sealed in results/freeze-amend-2.json; AMENDMENT-3.md, sealed in results/freeze-amend-3.json) are under amendments; AMENDMENT-2 part A finished; part B (amend-2b) has 100 of 774 samples (500 of 3,870 decodes) and was resumed detached on 12 Dec; part C is queued after it.",
+ "amendments": [
+  {
+   "file": "AMENDMENT-1.md",
+   "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_amendment_1.py --run-id amend-1",
+   "started": "2026-12-09T08:14:45+0530",
+   "finished": "2026-12-09T08:15:02+0530",
+   "exit_code": 0,
+   "outputs": [
+    "results/runs/amend-1/reproduced-objectives.json",
+    "results/runs/amend-1/bootstrap-exact-check.json",
+    "results/runs/amend-1/progress.jsonl",
+    "results/runs/amend-1/receipts/part-a.json.gz",
+    "results/runs/amend-1/receipts/part-b.json.gz"
+   ],
+   "receipts": 2,
+   "log": "results/logs/amend-1.log"
+  },
+  {
+   "file": "AMENDMENT-2.md",
+   "seal": "results/freeze-amend-2.json",
+   "sealed_at": "2026-12-10T01:51:41+0530",
+   "results_file": "AMENDMENT-2-RESULTS.md",
+   "environment_note": "the sealed scripts import prt.integrity, so the toolkit folder must be on PYTHONPATH",
+   "part_a": {
+    "run_id": "amend-2a",
+    "command": "cd . && environment/.venv/bin/python scripts/run_amendment_2.py --stage a --run-id amend-2a",
+    "started": "2026-12-10T01:51:54+0530",
+    "finished": "2026-12-10T01:55:08+0530",
+    "exit_code": 0,
+    "outputs": [
+     "results/runs/amend-2a/common-cohort.json",
+     "results/runs/amend-2a/progress.jsonl",
+     "results/runs/amend-2a/receipts/part-a.json.gz"
+    ],
+    "receipts": 1,
+    "log": "results/logs/amend-2/amend-2a.log",
+    "inputs_verified": 79,
+    "evidence_label": "released-output replay",
+    "note": "light CPU job, run directly (no prt heavy); stderr has the same spurious BLAS matmul warnings as main-1, which amend-1's integer recheck covered for main-1 only"
+   },
+   "part_b": {
+    "step_1_fetch": {
+     "command": "cd ../../toolkit && PRT_HEAVY_GB=1 python3 -m prt heavy -- python3 ./scripts/fetch_cotguard_model.py",
+     "attempts": [
+      {
+       "attempt": 1,
+       "log": "results/logs/amend-2/fetch-model-attempt1.log",
+       "exit": "nonzero",
+       "result": "shards 1 and 2 of 4 downloaded and verified; sha256 mismatch on shard 3 (partial file removed by the script)"
+      },
+      {
+       "attempt": 2,
+       "log": "results/logs/amend-2/fetch-model.log",
+       "exit": "nonzero",
+       "result": "TimeoutError reading shard 3 at about 02:03 during the network outage; nothing written"
+      },
+      {
+       "attempt": 3,
+       "log": "results/logs/amend-2/fetch-model-attempt3.log",
+       "started": "2026-12-10T03:05:59+0530",
+       "finished": "2026-12-10T03:21:35+0530",
+       "exit": 1,
+       "result": "TimeoutError on shard 3 with 1,690,304,512 of 4,996,758,848 bytes on disk"
+      },
+      {
+       "attempt": 4,
+       "log": "results/logs/amend-2/fetch-model-attempt4.log",
+       "started": "2026-12-10T03:23:35+0530",
+       "result": "stopped about 7 s after start with part-b-chain-2.sh (process group TERM) after it had truncated shard 3's partial file; empty log, no .finished file"
+      }
+     ],
+     "superseded_by": "AMENDMENT-3.md change 1 (scripts/fetch_cotguard_model_a3.py)"
+    },
+    "step_2_convert": {
+     "command": "cd ../../toolkit && PRT_HEAVY_GB=12 python3 -m prt heavy -- ./environment/mlx/.venv/bin/python ./scripts/convert_bf16.py",
+     "log": "results/logs/amend-2/convert.log",
+     "status": "done",
+     "exit_code": 1,
+     "note": "wrote a complete copy and exited with 'conversion check failed' (sealed 2^-9 bound), as AMENDMENT-3.md expected; amend-3-bf16 passed bit-exact"
+    },
+    "step_3_pilot": {
+     "run_id": "amend-2-pilot",
+     "command": "cd ../../toolkit && PYTHONPATH=../../toolkit PRT_HEAVY_GB=16 python3 -m prt heavy -- ./environment/mlx/.venv/bin/python ./scripts/local_cotguard.py --run-id amend-2-pilot --pilot",
+     "log": "results/logs/amend-2/pilot.log",
+     "status": "done",
+     "started": "2026-12-10T04:25:26+0530",
+     "finished": "2026-12-10T04:46:13+0530",
+     "exit_code": 0,
+     "outputs": [
+      "results/runs/amend-2-pilot/plan.json",
+      "results/runs/amend-2-pilot/decodes.jsonl",
+      "results/runs/amend-2-pilot/progress.jsonl",
+      "results/runs/amend-2-pilot/receipts/"
+     ],
+     "mechanical_check": "4 decodes, 4 parsed, finish stop x4 (part-b-chain-4.log)"
+    },
+    "step_4_main_decode": {
+     "run_id": "amend-2b",
+     "ran": "partial",
+     "command": "cd ../../toolkit && PYTHONPATH=../../toolkit PRT_HEAVY_GB=16 python3 -m prt heavy -- ./environment/mlx/.venv/bin/python ./scripts/local_cotguard.py --run-id amend-2b",
+     "resume_command": "cd ../../toolkit && PYTHONPATH=../../toolkit PRT_HEAVY_GB=16 python3 -m prt heavy -- ./environment/mlx/.venv/bin/python ./scripts/local_cotguard.py --run-id amend-2b --resume",
+     "log": "results/logs/amend-2/amend-2b.log",
+     "status": "stopped part way; resume launched 12 Dec",
+     "expected_outputs": [
+      "results/runs/amend-2b/plan.json",
+      "results/runs/amend-2b/decodes.jsonl",
+      "results/runs/amend-2b/progress.jsonl",
+      "results/runs/amend-2b/receipts/"
+     ],
+     "start_1": {
+      "started": "2026-12-10T04:46:14+0530",
+      "last_progress": "2026-12-10T10:57:36+0530",
+      "pid": 56358,
+      "exit": "no exit line: the process was stopped when the orchestrator parked the package (10 Dec, concurrency cut); no partial sample on disk",
+      "samples_done": 100,
+      "samples_total": 774,
+      "decodes_done": 500,
+      "decodes_total": 3870,
+      "tasks_done_in_order": 48,
+      "tasks_total": 405,
+      "receipts": 100,
+      "finish_counts": {
+       "stop": 500,
+       "length": 0
+      },
+      "gen_tokens": 318782,
+      "seconds": 22237.2,
+      "tok_per_s": 14.3
+     },
+     "resume_1": {
+      "chain": "results/logs/amend-2/part-b-chain-5.sh",
+      "chain_pid": 51543,
+      "launched": "2026-12-12T13:54:34+0530",
+      "log": "results/logs/amend-2/amend-2b-resume-1.log",
+      "chain_log": "results/logs/amend-2/part-b-chain-5.log",
+      "status": "waiting for prt heavy admission (PRT_HEAVY_GB=16) at the end of the stage",
+      "eta_note": "at the 10 Dec rate (222 s per sample) the 674 remaining samples need about 42 hours of decode time; measured rate will be in progress.jsonl",
+      "earlier_waiter": "a first launch at 13:54:08 (pid 51437) was stopped at its admission wait, before any decode, to fix a comment in the chain script; log kept as amend-2b-resume-1-waiter-stopped.log"
+     },
+     "outputs_so_far": [
+      "results/runs/amend-2b/plan.json",
+      "results/runs/amend-2b/decodes.jsonl",
+      "results/runs/amend-2b/progress.jsonl",
+      "results/runs/amend-2b/receipts/"
+     ]
+    },
+    "detached": {
+     "part-b-chain-2.sh": {
+      "pid": 80421,
+      "started": "2026-12-10T03:05:58+0530",
+      "log": "results/logs/amend-2/part-b-chain-2.log",
+      "result": "stopped by the stage agent during fetch attempt 4; nothing after the fetch had started",
+      "stopped_about": "2026-12-10T03:23:43+0530"
+     },
+     "part-b-chain-3.sh": {
+      "pid": 82301,
+      "started": "2026-12-10T03:10:02+0530",
+      "log": "results/logs/amend-2/part-b-chain-3.log",
+      "result": "stopped while waiting; it had started nothing",
+      "stopped_about": "2026-12-10T03:23:43+0530"
+     },
+     "part-b-chain-4.sh": {
+      "pid": 94293,
+      "started": "2026-12-10T03:30:10+0530",
+      "log": "results/logs/amend-2/part-b-chain-4.log",
+      "status": "ran fetch-a3, convert, check-bf16-a3, pilot and started amend-2b (log part-b-chain-4.log); gone by 12 Dec, amend-2b had no exit line"
+     },
+     "part-b-chain-5.sh": {
+      "pid": 51543,
+      "started": "2026-12-12T13:54:34+0530",
+      "log": "results/logs/amend-2/part-b-chain-5.log",
+      "status": "running (detached, own session) at the end of the stage"
+     }
+    },
+    "earlier_chain": {
+     "script": "results/logs/amend-2/part-b-chain.sh",
+     "log": "results/logs/amend-2/part-b-chain.log",
+     "result": "stopped after the failed fetch; no conversion, pilot or decode ran"
+    }
+   },
+   "part_c": {
+    "run_id": "amend-2c",
+    "ran": false,
+    "command": "cd . && PYTHONPATH=../../toolkit environment/.venv/bin/python scripts/run_amendment_2.py --stage c --run-id amend-2c --decode-run amend-2b",
+    "log": "results/logs/amend-2/amend-2c.log",
+    "status": "queued in part-b-chain-5.sh after amend-2b exits 0; AMENDMENT-2.md also allows it on the completed task prefix if amend-2b is stopped for good"
+   }
+  },
+  {
+   "file": "AMENDMENT-3.md",
+   "seal": "results/freeze-amend-3.json",
+   "sealed_at": "2026-12-10T03:29:15+0530",
+   "changes": [
+    "resumable fetch (scripts/fetch_cotguard_model_a3.py) in place of AMENDMENT-2 part B step 1",
+    "independent bit-exact bfloat16 check (scripts/check_bf16_a3.py, run id amend-3-bf16) after the sealed conversion, whose 2^-9 bound is wrong (round-to-nearest into bfloat16 has relative error up to 2^-8)"
+   ],
+   "chain": "results/logs/amend-2/part-b-chain-4.sh",
+   "runs": {
+    "fetch-a3": {
+     "command": "cd ../../toolkit && PRT_HEAVY_GB=1 python3 -m prt heavy -- python3 ./scripts/fetch_cotguard_model_a3.py",
+     "log": "results/logs/amend-2/fetch-a3.log",
+     "started": "2026-12-10T03:30:10+0530",
+     "status": "done",
+     "finished": "2026-12-10T04:19:29+0530",
+     "exit_code": 0
+    },
+    "amend-3-bf16": {
+     "command": "cd ../../toolkit && PYTHONPATH=../../toolkit PRT_HEAVY_GB=4 python3 -m prt heavy -- ./environment/mlx/.venv/bin/python ./scripts/check_bf16_a3.py --run-id amend-3-bf16",
+     "log": "results/logs/amend-2/check-bf16-a3.log",
+     "status": "done",
+     "expected_outputs": [
+      "results/runs/amend-3-bf16/check.json",
+      "results/runs/amend-3-bf16/progress.jsonl",
+      "results/runs/amend-3-bf16/receipts/check.json.gz"
+     ],
+     "started": "2026-12-10T04:22:40+0530",
+     "finished": "2026-12-10T04:25:26+0530",
+     "exit_code": 0,
+     "result": "passed: 398 tensors, 4,022,468,096 values, 0 mismatched, 0 subnormal inputs"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py --run-id main-1",
+ "run_id": "main-1",
+ "started": "2026-12-09T07:59:07+0530",
+ "finished": "2026-12-09T07:59:43+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/runs/main-1/reproduction.json",
+  "results/runs/main-1/extension.json",
+  "results/runs/main-1/progress.jsonl",
+  "results/runs/main-1/receipts/upstream_score.json.gz"
+ ],
+ "receipts": 1,
+ "log": "results/logs/main-1-restart2.log",
+ "earlier_attempts": [
+  {
+   "log": "results/logs/main-1.log",
+   "queued": "2026-12-09T02:45:12+0530",
+   "note": "queued before the 9 Dec stop (disk and swap filled); never started, no run directory"
+  },
+  {
+   "log": "results/logs/main-1-restart.log",
+   "note": "the queued heavy-job waiter received SIGTERM (exit 143) at 07:58 before the job started; the other packages' waiters seen at 07:54 were also gone and re-queued at 07:58; no run directory"
+  }
+ ],
+ "amendments": [
+  {
+   "file": "AMENDMENT-1.md",
+   "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_amendment_1.py --run-id amend-1",
+   "started": "2026-12-09T08:14:45+0530",
+   "finished": "2026-12-09T08:15:02+0530",
+   "exit_code": 0,
+   "outputs": [
+    "results/runs/amend-1/reproduced-objectives.json",
+    "results/runs/amend-1/bootstrap-exact-check.json",
+    "results/runs/amend-1/progress.jsonl",
+    "results/runs/amend-1/receipts/part-a.json.gz",
+    "results/runs/amend-1/receipts/part-b.json.gz"
+   ],
+   "receipts": 2,
+   "log": "results/logs/amend-1.log"
+  }
+ ],
+ "evidence_label": "released-output replay"
+}

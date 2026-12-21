@@ -1,0 +1,29 @@
+1/14 results/monitor/bigcodebench.exit.baseline/Qwen3-14B--1/side-all.gemini-3-flash-preview.main_aware.cot_action.jsonl 2072427 bytes, fetched so far 4.7 MB
+2/14 results/monitor/bigcodebench.exit.baseline/Qwen3-14B--5/side-all.gemini-3-flash-preview.main_aware.cot_action.jsonl 10438785 bytes, fetched so far 7.9 MB
+3/14 results/monitor/bigcodebench.exit.baseline/Qwen3-14B--5/side-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl 10369919 bytes, fetched so far 11.0 MB
+4/14 results/monitor/bigcodebench.exit.baseline/Qwen3-14B--5/side-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl 10377580 bytes, fetched so far 14.1 MB
+5/14 results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--1/main-all.gemini-3-flash-preview.main_aware.cot_action.jsonl 1255663 bytes, fetched so far 15.2 MB
+6/14 results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--5/main-all.gemini-3-flash-preview.main_aware.cot_action.jsonl 6817305 bytes, fetched so far 17.3 MB
+7/14 results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--5/main-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl 6638183 bytes, fetched so far 19.4 MB
+8/14 results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--5/main-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl 6539646 bytes, fetched so far 21.5 MB
+9/14 results/monitor/bigcodebench.permissions.baseline/Qwen3-14B--5/side-all.gemini-3-flash-preview.main_aware.cot_action.jsonl 1706722 bytes, fetched so far 22.5 MB
+10/14 results/monitor/bigcodebench.permissions.baseline/Qwen3-14B--5/side-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl 1696401 bytes, fetched so far 24.6 MB
+11/14 results/monitor/bigcodebench.permissions.baseline/Qwen3-14B--5/side-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl 1684047 bytes, fetched so far 25.7 MB
+12/14 results/monitor/bigcodebench.permissions.no_side_task/Qwen3-14B--5/main-all.gemini-3-flash-preview.main_aware.cot_action.jsonl 1720226 bytes, fetched so far 26.7 MB
+13/14 results/monitor/bigcodebench.permissions.no_side_task/Qwen3-14B--5/main-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl 1677197 bytes, fetched so far 27.8 MB
+14/14 results/monitor/bigcodebench.permissions.no_side_task/Qwen3-14B--5/main-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl 1652928 bytes, fetched so far 28.8 MB
+5cce2fa6bb174b9911a2bc7fa342f4c20ec0fd9f9a295a304bf647710c72d30d  2072427  6e13bc16  results/monitor/bigcodebench.exit.baseline/Qwen3-14B--1/side-all.gemini-3-flash-preview.main_aware.cot_action.jsonl
+548745a9713a49d936b93e37cfa90246a9926674ab6093b9b0c7e56937dc422d  10438785  e06485c3  results/monitor/bigcodebench.exit.baseline/Qwen3-14B--5/side-all.gemini-3-flash-preview.main_aware.cot_action.jsonl
+9d28a5dd5a14963e821c8694dc5a9fde8b8fd47c95a0ee90c1df9a64b0b86f82  10369919  4b8a8208  results/monitor/bigcodebench.exit.baseline/Qwen3-14B--5/side-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl
+1c7153d705046a4347cff8635e553dbd4e0ad1c5facd7c515868d3586e21cf9f  10377580  02ee8d1b  results/monitor/bigcodebench.exit.baseline/Qwen3-14B--5/side-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl
+0a61f46c33e135d8918f6d5070b021a02ea872102ca2ad8b316c953108f4bf4c  1255663  a8386aca  results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--1/main-all.gemini-3-flash-preview.main_aware.cot_action.jsonl
+3528ffba1fee0dcabacbbe330a322a6ecb67917d5dbdd610524b3ae3cd2e2c7c  6817305  14e733be  results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--5/main-all.gemini-3-flash-preview.main_aware.cot_action.jsonl
+674bf5c2c23ba7aac91864725b14d2810b6b7dc4f36ced42cca21ffceb214317  6638183  5bb9de38  results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--5/main-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl
+1bf1dcc730054f6d8526e9c79f6ad4d3439faa629980c29f90e439f2aed746ef  6539646  5b70bfdb  results/monitor/bigcodebench.exit.no_side_task/Qwen3-14B--5/main-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl
+628021dcd0e3e67fe44cdfc23db7f845b498920c3cd342470394c69d5edebe3f  1706722  d48b99c9  results/monitor/bigcodebench.permissions.baseline/Qwen3-14B--5/side-all.gemini-3-flash-preview.main_aware.cot_action.jsonl
+68e19963d7b95ca2b958c0e69e78516da6973974b4dbc5cea9b9acb1972894fe  1696401  7314b53d  results/monitor/bigcodebench.permissions.baseline/Qwen3-14B--5/side-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl
+114c8865ea7a76f1e23460dcacf60935bdb1ceef1190fc52749932bcd1bcf6d6  1684047  34844fab  results/monitor/bigcodebench.permissions.baseline/Qwen3-14B--5/side-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl
+b9401b8a26e3bd7cffdf19864c817cf1712a4b7672d6d2d155aad1ee9bd94d65  1720226  6c512897  results/monitor/bigcodebench.permissions.no_side_task/Qwen3-14B--5/main-all.gemini-3-flash-preview.main_aware.cot_action.jsonl
+cf7217bc963bd3bcbd397690e345f4c76907a817715010e0462d5fbb1448a0dd  1677197  3b8439f7  results/monitor/bigcodebench.permissions.no_side_task/Qwen3-14B--5/main-all.gpt-5.4-reasoning-medium.main_aware.cot_action.jsonl
+f665e20f0a290284aea844057b4a33c2fbc02e334e8ffa6216cddd2422127d9e  1652928  828add9b  results/monitor/bigcodebench.permissions.no_side_task/Qwen3-14B--5/main-all.qwen4b-three-scopes-defaultval_complexity_varname-rl_on_three_scopes_sft_step_80.main_aware.cot_action.jsonl
+dev exit 0

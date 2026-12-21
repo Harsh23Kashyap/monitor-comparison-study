@@ -1,0 +1,55 @@
+{
+ "pairs": [
+  {
+   "old": "amend-2c",
+   "new": "rerun-amend-2c",
+   "files": [
+    "local-rerun-analysis.json",
+    "progress.jsonl",
+    "receipts/part-c.json.gz"
+   ],
+   "fields": 3420,
+   "differences": 0
+  },
+  {
+   "old": "main-1",
+   "new": "rerun-2",
+   "files": [
+    "extension.json",
+    "progress.jsonl",
+    "reproduction.json",
+    "receipts/upstream_score.json.gz"
+   ],
+   "fields": 4330,
+   "differences": 0
+  },
+  {
+   "old": "amend-1",
+   "new": "rerun-2-amend-1",
+   "files": [
+    "bootstrap-exact-check.json",
+    "progress.jsonl",
+    "reproduced-objectives.json",
+    "receipts/part-a.json.gz",
+    "receipts/part-b.json.gz"
+   ],
+   "fields": 1549,
+   "differences": 0
+  },
+  {
+   "old": "amend-2a",
+   "new": "rerun-3-amend-2a",
+   "files": [
+    "common-cohort.json",
+    "progress.jsonl",
+    "receipts/part-a.json.gz"
+   ],
+   "fields": 14888,
+   "differences": 0
+  }
+ ],
+ "differences": [],
+ "n_fields": 24187,
+ "plain_members_present": 72,
+ "plain_members_bad_hash": 0
+}

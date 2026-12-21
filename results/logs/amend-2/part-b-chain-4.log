@@ -1,0 +1,5 @@
+2026-12-10T04:19:29+0530 fetch-a3 exit 0
+2026-12-10T04:22:40+0530 convert exit 1
+2026-12-10T04:25:26+0530 check-bf16-a3 exit 0
+2026-12-10T04:46:13+0530 pilot exit 0
+pilot check: 4 decodes, 4 parsed, finish ['stop', 'stop', 'stop', 'stop'], gen tokens [643, 630, 1315, 1044]

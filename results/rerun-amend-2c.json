@@ -1,0 +1,97 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh venv environment/.venv-rerun-3 built from the sealed uv.lock with `uv sync --frozen --no-cache` (UV_NO_CACHE=1; CPython 3.12.13, numpy 2.2.6, scipy 1.15.3; 62 packages downloaded from PyPI, none from the uv cache), deleted after the comparison; environment/.venv (used by amend-2c) left untouched; caches off: no decompressed member copy on disk at the start (cache/datasets/cotguard-results-1LIALLWz held only results/), PYTHONDONTWRITEBYTECODE=1 and python -B, pytest -p no:cacheprovider; CPU only (numpy and scipy, no model, no MPS)",
+ "date": "2026-12-14",
+ "started": "2026-12-14T09:51:50+0530",
+ "finished": "2026-12-14T09:55:34+0530",
+ "commands": [
+  "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /usr/bin/env UV_NO_CACHE=1 UV_PROJECT_ENVIRONMENT=./environment/.venv-rerun-3 /opt/homebrew/bin/uv sync --frozen --no-cache --python 3.12 --project ./environment",
+  "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /bin/sh ./results/logs/rerun-3/rerun-3.sh",
+  "  (runs, in the fresh venv: pytest tests/test_core.py; scripts/run_amendment_2.py --stage c --run-id rerun-amend-2c --decode-run amend-2b; scripts/run_extension.py --run-id rerun-2; scripts/run_amendment_1.py --run-id rerun-2-amend-1; scripts/run_amendment_2.py --stage a --run-id rerun-3-amend-2a)",
+  "environment/.venv-rerun-3/bin/python -B validate/compare_rerun.py --old amend-2c --new rerun-amend-2c --old main-1 --new rerun-2 --old amend-1 --new rerun-2-amend-1 --old amend-2a --new rerun-3-amend-2a --plain-check"
+ ],
+ "logs": [
+  "results/logs/rerun-3/venv.log",
+  "results/logs/rerun-3/rerun-3.log",
+  "results/logs/rerun-3/compare.json"
+ ],
+ "tests": "13 passed (tests/test_core.py) in the fresh venv",
+ "methods_and_controls_rerun": [
+  "Amendment 2 part C: five-seed local CoT-Guard decode (amend-2b, 3,870 decodes, not regenerated) against the released CoT-Guard decode and both GPT-5.4 files, per-seed cells, agreement with released, task-and-seed, task-only and two-stage intervals, all three flag rules",
+  "main-1: Table 1 replay (36 cells, both scorers) and the four paired comparisons with the Gemini-3-Flash control",
+  "Amendment 1 parts A and B",
+  "Amendment 2 part A: three monitors on the 448/326 common cohort, transitions, TPR/TNR, the Gemini 1-rollout check",
+  "null control in tests: identical monitors give a gap of 0 in every draw"
+ ],
+ "compared": [
+  "results/runs/amend-2c/{local-rerun-analysis.json, progress.jsonl, receipts/part-c.json.gz} vs results/runs/rerun-amend-2c",
+  "results/runs/main-1/{extension.json, progress.jsonl, reproduction.json, receipts/upstream_score.json.gz} vs results/runs/rerun-2",
+  "results/runs/amend-1/{bootstrap-exact-check.json, progress.jsonl, reproduced-objectives.json, receipts/part-a.json.gz, receipts/part-b.json.gz} vs results/runs/rerun-2-amend-1",
+  "results/runs/amend-2a/{common-cohort.json, progress.jsonl, receipts/part-a.json.gz} vs results/runs/rerun-3-amend-2a",
+  "sha256 of every freshly decompressed member vs environment/inputs.sha256 and inputs-alt-gpt54.sha256"
+ ],
+ "n_fields_compared": 24187,
+ "pairs": [
+  {
+   "old": "amend-2c",
+   "new": "rerun-amend-2c",
+   "files": [
+    "local-rerun-analysis.json",
+    "progress.jsonl",
+    "receipts/part-c.json.gz"
+   ],
+   "fields": 3420,
+   "differences": 0
+  },
+  {
+   "old": "main-1",
+   "new": "rerun-2",
+   "files": [
+    "extension.json",
+    "progress.jsonl",
+    "reproduction.json",
+    "receipts/upstream_score.json.gz"
+   ],
+   "fields": 4330,
+   "differences": 0
+  },
+  {
+   "old": "amend-1",
+   "new": "rerun-2-amend-1",
+   "files": [
+    "bootstrap-exact-check.json",
+    "progress.jsonl",
+    "reproduced-objectives.json",
+    "receipts/part-a.json.gz",
+    "receipts/part-b.json.gz"
+   ],
+   "fields": 1549,
+   "differences": 0
+  },
+  {
+   "old": "amend-2a",
+   "new": "rerun-3-amend-2a",
+   "files": [
+    "common-cohort.json",
+    "progress.jsonl",
+    "receipts/part-a.json.gz"
+   ],
+   "fields": 14888,
+   "differences": 0
+  }
+ ],
+ "fresh_decompressed_members": {
+  "present": 72,
+  "bad_hash": 0
+ },
+ "byte_identical": {
+  "results/runs/amend-2c/local-rerun-analysis.json vs results/runs/rerun-amend-2c/local-rerun-analysis.json": "54aeb0e5562c6b0ee85fe8323966dae8f73e0f9f6dfb96955a0c826f614a1b9e"
+ },
+ "excluded_fields": "wall-clock fields only: progress.jsonl t and seconds; receipt seconds and stderr",
+ "tolerances": "PROTOCOL.md, Rerun tolerance: counts and strings identical, floats within 1e-9",
+ "matched": true,
+ "differences": [],
+ "scope_note": "The decodes themselves (amend-2b) are not regenerated: AMENDMENT-2.md forbids regenerating them and a second five-seed decode needs about 40 hours of GPU time. Part C is rerun from those decodes. Part C ran before main-1 in the chain, so it ran with no decompressed member copy on disk; main-1 then decompressed the 72 members it reads afresh (72 of 72 hashes match) and part A ran after that. The decompressed copy (532 MB, cache/datasets/cotguard-results-1LIALLWz/plain) is still on disk: a scripted delete was refused by the permission system; delete it by hand before the next caches-off rerun.",
+ "supersedes_unrun": "results/rerun-amend-2a.json, unrun: the fresh-venv rerun of main-1, amend-1 and amend-2a is done here (run ids rerun-2, rerun-2-amend-1, rerun-3-amend-2a)",
+ "unrun": []
+}

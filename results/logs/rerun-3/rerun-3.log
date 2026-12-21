@@ -1,0 +1,35 @@
+2026-12-14 09:53:15 tests
+.............                                                            [100%]
+=============================== warnings summary ===============================
+tests/test_core.py::test_bootstrap_identical_monitors_gives_zero_gap
+tests/test_core.py::test_bootstrap_recovers_point_gap_and_is_seeded
+  ./src/cotguard_gap/stats.py:62: RuntimeWarning: divide by zero encountered in matmul
+    out[:, j] = gaps_from_counts(w @ m)[2]
+
+tests/test_core.py::test_bootstrap_identical_monitors_gives_zero_gap
+tests/test_core.py::test_bootstrap_recovers_point_gap_and_is_seeded
+  ./src/cotguard_gap/stats.py:62: RuntimeWarning: overflow encountered in matmul
+    out[:, j] = gaps_from_counts(w @ m)[2]
+
+tests/test_core.py::test_bootstrap_identical_monitors_gives_zero_gap
+tests/test_core.py::test_bootstrap_recovers_point_gap_and_is_seeded
+  ./src/cotguard_gap/stats.py:62: RuntimeWarning: invalid value encountered in matmul
+    out[:, j] = gaps_from_counts(w @ m)[2]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+13 passed, 6 warnings in 42.28s
+2026-12-14 09:53:57 part c
+wrote ./results/runs/rerun-amend-2c
+2026-12-14 09:54:10 main-1
+./src/cotguard_gap/stats.py:62: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = gaps_from_counts(w @ m)[2]
+./src/cotguard_gap/stats.py:62: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = gaps_from_counts(w @ m)[2]
+./src/cotguard_gap/stats.py:62: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = gaps_from_counts(w @ m)[2]
+wrote ./results/runs/rerun-2
+2026-12-14 09:54:39 amend-1
+wrote ./results/runs/rerun-2-amend-1
+2026-12-14 09:54:50 part a
+wrote ./results/runs/rerun-3-amend-2a
+2026-12-14 09:55:34 done

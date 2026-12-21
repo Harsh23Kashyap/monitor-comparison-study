@@ -1,0 +1,4 @@
+{"step": "start", "t": 1796856931.155694, "pid": 50069, "done_before": 0, "work_samples": 2}
+{"step": "progress", "samples_this_start": 1, "decodes_total": 2, "gen_tokens_this_start": 1273, "seconds": 490.9, "tok_per_s": 2.6, "t": 1796857429.747473}
+{"step": "progress", "samples_this_start": 2, "decodes_total": 4, "gen_tokens_this_start": 3632, "seconds": 1231.5, "tok_per_s": 2.9, "t": 1796858170.385484}
+{"step": "done", "decodes_total": 4, "seconds": 1231.6, "t": 1796858170.411088}

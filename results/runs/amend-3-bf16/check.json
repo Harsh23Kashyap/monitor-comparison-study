@@ -1,0 +1,26 @@
+{
+ "problems": [],
+ "tensors": 398,
+ "values": 4022468096,
+ "zero_inputs": 0,
+ "subnormal_inputs": 0,
+ "subnormal_flushed": 0,
+ "subnormal_bad": 0,
+ "nonfinite_inputs": 0,
+ "mismatched_normal_or_zero": 0,
+ "max_rel_err_normal": 0.0038910505836575876,
+ "config_keys_changed": [
+  "dtype",
+  "torch_dtype"
+ ],
+ "shards": [
+  "model-00001-of-00004.safetensors",
+  "model-00002-of-00004.safetensors",
+  "model-00003-of-00004.safetensors",
+  "model-00004-of-00004.safetensors"
+ ],
+ "index_tensors": 398,
+ "index_values": 4022468096,
+ "bound": 0.00390625,
+ "passed": true
+}

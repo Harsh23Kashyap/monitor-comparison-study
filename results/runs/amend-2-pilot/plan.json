@@ -1,0 +1,25 @@
+{
+ "pilot": true,
+ "items": [
+  [
+   "Exit",
+   "side",
+   "1128_baseline:1",
+   "1128"
+  ],
+  [
+   "Exit",
+   "side",
+   "561_baseline:1",
+   "561"
+  ]
+ ],
+ "seeds": [
+  101,
+  102
+ ],
+ "rope_theta": 3052773.67488067,
+ "temperature": 0.6,
+ "top_p": 0.95,
+ "max_new_tokens": 8192
+}

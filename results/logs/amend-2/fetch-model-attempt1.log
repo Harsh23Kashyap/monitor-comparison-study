@@ -1,0 +1,13 @@
+config.json: 1536 bytes in 2 s
+generation_config.json: 214 bytes in 1 s
+model.safetensors.index.json: 32856 bytes in 2 s
+tokenizer_config.json: 5431 bytes in 2 s
+special_tokens_map.json: 613 bytes in 2 s
+added_tokens.json: 707 bytes in 2 s
+chat_template.jinja: 4168 bytes in 2 s
+vocab.json: 2776833 bytes in 4 s
+merges.txt: 1671853 bytes in 3 s
+README.md: 5174 bytes in 1 s
+model-00001-of-00004.safetensors: 4990095032 bytes in 464 s
+model-00002-of-00004.safetensors: 4944309096 bytes in 434 s
+sha256 mismatch for model-00003-of-00004.safetensors

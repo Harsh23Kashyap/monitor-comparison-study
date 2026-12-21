@@ -1,0 +1,66 @@
+{
+ "n_clusters": 421,
+ "per_seed": [
+  {
+   "seed": 20261209,
+   "nan_draws": 1,
+   "nan_pattern_equal": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "seed": 20261210,
+   "nan_draws": 3,
+   "nan_pattern_equal": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "seed": 20261211,
+   "nan_draws": 1,
+   "nan_pattern_equal": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "seed": 20261212,
+   "nan_draws": 3,
+   "nan_pattern_equal": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "seed": 20261213,
+   "nan_draws": 1,
+   "nan_pattern_equal": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "fixed_ci": {
+  "float": [
+   14.633511088343807,
+   22.21243988629344
+  ],
+  "integer": [
+   14.633511088343807,
+   22.21243988629344
+  ],
+  "max_abs_diff": 0.0
+ },
+ "two_stage_ci": {
+  "float": [
+   6.08241612312174,
+   32.03067882579775
+  ],
+  "integer": [
+   6.08241612312174,
+   32.03067882579775
+  ],
+  "max_abs_diff": 0.0
+ },
+ "main1_fixed_ci": [
+  14.633511088343807,
+  22.21243988629344
+ ],
+ "main1_two_stage_ci": [
+  6.08241612312174,
+  32.03067882579775
+ ],
+ "integer_vs_main1_max_abs_diff": 0.0
+}

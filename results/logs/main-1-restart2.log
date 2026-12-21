@@ -1,0 +1,8 @@
+./src/cotguard_gap/stats.py:62: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = gaps_from_counts(w @ m)[2]
+./src/cotguard_gap/stats.py:62: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = gaps_from_counts(w @ m)[2]
+./src/cotguard_gap/stats.py:62: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = gaps_from_counts(w @ m)[2]
+wrote ./results/runs/main-1
+exit 0

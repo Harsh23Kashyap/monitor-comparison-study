@@ -1,0 +1,17 @@
+{
+ "pairs": [
+  {
+   "old": "amend-2a",
+   "new": "rerun-2-amend-2a",
+   "files": [
+    "common-cohort.json",
+    "progress.jsonl",
+    "receipts/part-a.json.gz"
+   ],
+   "fields": 14888,
+   "differences": 0
+  }
+ ],
+ "differences": [],
+ "n_fields": 14888
+}

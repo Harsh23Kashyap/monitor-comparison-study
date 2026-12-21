@@ -1,0 +1,1 @@
+{"passed": true, "tensors": 398, "values": 4022468096, "max_rel_err_normal": 0.0038910505836575876, "subnormal_inputs": 0, "subnormal_flushed": 0, "mismatched_normal_or_zero": 0, "problems": []}

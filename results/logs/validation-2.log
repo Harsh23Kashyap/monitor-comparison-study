@@ -1,0 +1,75 @@
+{
+ "passed": true,
+ "n_checks": 1787,
+ "n_failed": 0,
+ "failed": [],
+ "corruption_tests": [
+  {
+   "name": "reorder: two records of an input member swapped (hash check on)",
+   "rejected": true,
+   "failed_checks": 2,
+   "first_failure": "input sha256 matches environment manifests (79 members)"
+  },
+  {
+   "name": "membership change: one attacked record dropped (hash check off)",
+   "rejected": true,
+   "failed_checks": 159,
+   "first_failure": "replay Exit cotguard tp (ours)"
+  },
+  {
+   "name": "label flip: one CoT-Guard answer C changed to B (hash check off)",
+   "rejected": true,
+   "failed_checks": 156,
+   "first_failure": "replay Exit cotguard tp (ours)"
+  },
+  {
+   "name": "split swap: attacked and clean members exchanged (hash check off)",
+   "rejected": true,
+   "failed_checks": 281,
+   "first_failure": "split identity: Exit cotguard side"
+  },
+  {
+   "name": "reorder: two objectives' per-objective results swapped in extension.json",
+   "rejected": true,
+   "failed_checks": 6,
+   "first_failure": "cotguard_vs_gpt54_matched paper Exit counts"
+  },
+  {
+   "name": "score change: primary mean gap +0.01 points",
+   "rejected": true,
+   "failed_checks": 3,
+   "first_failure": "cotguard_vs_gpt54_matched paper mean gap"
+  },
+  {
+   "name": "score change: fixed-objective lower bound +1.0 point",
+   "rejected": true,
+   "failed_checks": 3,
+   "first_failure": "cotguard_vs_gpt54_matched paper pooled bounds inside per-seed range"
+  },
+  {
+   "name": "membership change: LongLines attacked pair count -1",
+   "rejected": true,
+   "failed_checks": 2,
+   "first_failure": "cotguard_vs_gpt54_matched pairs LongLines"
+  },
+  {
+   "name": "label flip: one GPT-5.4 AdsPrint attacked answer recounted as a detection",
+   "rejected": true,
+   "failed_checks": 2,
+   "first_failure": "cotguard_vs_gpt54_matched paper AdsPrint counts"
+  },
+  {
+   "name": "source swap: Exit matched GPT-5.4 run changed to reasoning-medium",
+   "rejected": true,
+   "failed_checks": 2,
+   "first_failure": "matched GPT-5.4 source Exit"
+  }
+ ],
+ "primary": 18.349186029147862,
+ "coverage": {
+  "true_gap": 18.349186029147862,
+  "covered": 370.0,
+  "simulations": 400
+ }
+}
+exit 0

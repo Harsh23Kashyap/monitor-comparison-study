@@ -1,0 +1,22 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-09T02:12:24+0530",
+ "files": {
+  "BASELINE_FIDELITY.md": "823b036fa1b26aaf88c2974b0f444c8789a81f4c85c6bc49cd562c632dceb50e",
+  "PROTOCOL.md": "8518de13290463936cf72b9e54b99f0a04da4fe3283edac093b2c92ad29f4886",
+  "environment/members-alt-gpt54.tsv": "693eac583508d2c3ddb9aed56aa07eef6b9bc7f3c1afd0c8d3b3ce95531be008",
+  "environment/members.tsv": "829f80286a06c938a58f1b00df5956c7e81d5a7f6a99639a1641f61b1898c22d",
+  "environment/pyproject.toml": "8ab6121093b31594166bdd5f01f0037d4d91c048e14995ba1d66fcc7f2677c15",
+  "environment/uv.lock": "e1609d53b3e089eed2532c15f93b83d40012420cfe9d168e6c48520388917eb9",
+  "scripts/fetch_members.py": "0303b254c62d0e509922595f89820b059069e879b7d2e0afd8a580b1dd5e00fe",
+  "scripts/run_extension.py": "93ce2791264c3dee8086cdb0ca951060b27699520491e669eb3f80b28059c3b1",
+  "scripts/upstream_score.py": "68b3dd70bd824342b110989a92883ebbce4cd40a0db4a90026782a6e0c49ef26",
+  "src/cotguard_gap/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cotguard_gap/analysis.py": "a26e8d72d98ca15c492549328950f243341006abd183b7fb2d13402886e27be9",
+  "src/cotguard_gap/data.py": "f8270001de2dca59ff4ac45c8dfd1f92c3ce8ba8a161b13e2c53c6b0c68d6f6b",
+  "src/cotguard_gap/replay.py": "204a2b66c0523f37bd7413e29f8c383a94b3136a28d14890dc6bf21044b7f4e2",
+  "src/cotguard_gap/score.py": "c2d8e19f1e842c4abbef6e27a00efed9d297045896705bc415f9868cd717e3e7",
+  "src/cotguard_gap/stats.py": "53be253faf73c442dc126d883482fbfd4391a519ff077e2e4c1fb871de1d2d72",
+  "tests/test_core.py": "fe8308336996eb6ed956018f2f8cc005b0b55865a88700f5d39f08e26c47d5ef"
+ }
+}

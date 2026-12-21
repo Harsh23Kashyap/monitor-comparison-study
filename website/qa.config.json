@@ -1,0 +1,160 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "loadingSelector": "[aria-busy='true']",
+  "storageKeys": [
+    "cotguard-recheck-prefs"
+  ],
+  "steps": [
+    {
+      "name": "choose objective AdsPrint",
+      "actions": [
+        {
+          "select": [
+            "#objective",
+            "AdsPrint"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case h3",
+            "AdsPrint"
+          ]
+        },
+        {
+          "text": [
+            "#case .gap-line",
+            "\\+48\\.00 points"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "compare the two GPT-5.4 files",
+      "actions": [
+        {
+          "click": "#comparison-seg label:nth-of-type(3)"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#overall",
+            "two GPT-5.4 files"
+          ]
+        },
+        {
+          "text": [
+            "#overall",
+            "-21\\.45"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "count anything but A as a flag",
+      "actions": [
+        {
+          "click": "#comparison-seg label:nth-of-type(1)"
+        },
+        {
+          "click": "#case-rule-seg label:nth-of-type(3)"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#overall",
+            "\\+2\\.59"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "move the flag line to C or D",
+      "actions": [
+        {
+          "click": "#rule-seg label:nth-of-type(2)"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#rule-results li.is-on",
+            "17\\.96"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "switch to dark theme",
+      "actions": [
+        {
+          "click": "#theme"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#theme svg + svg",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "preview the record for Exit",
+      "actions": [
+        {
+          "select": [
+            "#objective",
+            "Exit"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#record-preview",
+            "Exit"
+          ]
+        },
+        {
+          "text": [
+            "#record-name",
+            "cotguard-case-exit"
+          ]
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "paused"
+        ]
+      }
+    ]
+  },
+  "export": {
+    "trigger": "#export",
+    "checker": "python3 website/tools/check_case.py {file}"
+  },
+  "colorSchemes": [
+    "dark"
+  ],
+  "minTabStops": 10,
+  "tabStops": 30
+}
