@@ -1,5 +1,9 @@
 # CoT-Guard re-scored: two GPT-5.4 files, the same samples, and the lead under resampling
 
+[Open the website](https://harsh-monitor-comparison-study.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/monitor-comparison-study)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 An independent study of "CoT-Guard: Small Models for Strong Monitoring" (Diwan, H. Wang, Kapusuzoglu, Moradi, Chakraborty, Iyengar, Sahu, H. Zhang and G. Wang, arXiv:2605.12746v1); not affiliated with or endorsed by its authors.
 
 ## The question
