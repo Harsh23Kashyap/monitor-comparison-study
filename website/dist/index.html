@@ -11,13 +11,14 @@
   <meta property="og:title" content="CoT-Guard recheck: the released monitor outputs, re-scored">
   <meta property="og:description" content="Re-scoring the released CoT-Guard outputs: two GPT-5.4 files on one cohort, paired task-clustered intervals and a case explorer.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="share.png">
+  <meta property="og:image" content="https://harsh-monitor-comparison-study.dhruv249983.chatgpt.site/share.png">
+  <link rel="canonical" href="https://harsh-monitor-comparison-study.dhruv249983.chatgpt.site/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#f0f5f3">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>document.documentElement.classList.add('m-enter');setTimeout(function(){document.documentElement.classList.add('m-enter-done')},700)</script>
   <script>try{var t=JSON.parse(localStorage.getItem("cotguard-recheck-prefs")||"{}").theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-  <script type="module" crossorigin src="/assets/main-DCktGwzn.js"></script>
+  <script type="module" crossorigin src="/assets/main-BW1wAeBE.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/main-ClEekQTR.css">
 </head>
 <body>
@@ -233,7 +234,7 @@
     <section class="section section--alt" id="flagline" style="--h: 1">
       <div class="wrap split">
         <div class="split__text">
-          <h2>Where the flag line sits among the 4 answers, same samples</h2>
+          <h2>How flag rules treat the 4 answers on the same samples</h2>
           <p>Only C counts as a flag in the paper. Clean samples answered B: CoT-Guard 4 of 326, the gpt-5.4 file 43 and the reasoning-medium file 67, so a rule that counts anything but A turns each of those into a false alarm.</p>
           <p>Move the line and CoT-Guard's gap to each file changes.</p>
         </div>
@@ -260,11 +261,11 @@
     <section class="section" id="compare" style="--h: 1">
       <div class="wrap">
           <h2>Compare two monitors on the common cohort</h2>
-          <p class="intro-line">Pick an objective, two monitors and a flag rule. Every count comes from the validated run file.</p>
+          <p class="intro-line">Choose an objective, a monitor pair and a flag rule to inspect the saved counts.</p>
           <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading the re-scored results</p>
           <div id="skeleton" class="skeleton-case" aria-hidden="true"><span></span><span></span></div>
           <div id="error" class="error-box" hidden>
-            <p><strong>The saved results did not load.</strong> <span id="error-reason"></span> Check the connection and press Retry.</p>
+            <p><strong>The saved results could not load.</strong> <span id="error-reason"></span> Check your connection and try again.</p>
             <button id="retry" class="btn btn--secondary" type="button">Retry</button>
           </div>
           <div id="app" class="explorer" hidden>
@@ -287,14 +288,14 @@
         <div class="split" id="record-row">
           <div class="split__text">
             <h2>Nine-objective comparison and case record for the chosen pair</h2>
-            <p id="overall">The nine-objective result appears once the run file has loaded.</p>
+            <p id="overall">Loading the nine-objective comparison.</p>
             <div class="play">
               <button class="btn btn--secondary" id="play" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>Step through objectives</button>
               <button class="icon-btn" id="pause" type="button" aria-label="Pause the walk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg></button>
               <button class="icon-btn" id="reset" type="button" aria-label="Back to the first objective"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
               <span id="playstate" class="playstate">paused</span>
             </div>
-            <p class="source">The record carries the data file's sha256, JSON pointers into the run file and the claim ids; website/tools/check_case.py recomputes it from the counts.</p>
+            <p class="source">The download includes the data file's sha256, source pointers and claim ids. Check its counts with website/tools/check_case.py.</p>
           </div>
           <div class="panel record" data-ui="record">
             <div class="record__bar"><span class="record__name" id="record-name">Case record</span><button class="btn btn--primary" id="export" type="button" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download case record</button></div>
@@ -309,12 +310,12 @@
       <div class="wrap">
         <div class="split">
           <div class="split__text">
-            <h2>Checks on the numbers in this study</h2>
+            <h2>How the saved results were checked</h2>
             <ul class="checks">
             <li><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Validator: 3,276 checks</h3><p>A separate validator recomputed the common-cohort results with integer bootstrap weights: -26.82 to -18.71 for the gap between the two GPT-5.4 files.</p></li>
             <li><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>Local rerun: 3,870 decodes</h3><p>A separate validator rebuilt the five-seed analysis from the raw decodes, and a fresh-environment rerun of it was byte-identical.</p></li>
             <li><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>Evidence labels in this study</h3><p>Common-cohort numbers replay the released outputs and were repeated from a fresh environment. Five-seed numbers come from our local run of the released checkpoint.</p></li>
-            <li><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></svg>Shown: counts and the 4 answer letters</h3><p>The released outputs carry no licence, so no monitor transcript or generated code appears here, and nothing needed redacting.</p></li>
+            <li><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></svg>Shown: counts and the 4 answer letters</h3><p>The released outputs have no stated licence. This page shows only counts and answer letters, without monitor transcripts or generated code.</p></li>
           </ul>
           </div>
           <div class="panel ledger" data-ui="check-ledger">

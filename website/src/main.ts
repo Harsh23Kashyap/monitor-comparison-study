@@ -283,7 +283,7 @@ async function start(): Promise<void> {
     app.setAttribute("data-ready", "");
     skeleton.hidden = true;
     status.setAttribute("aria-busy", "false");
-    status.textContent = "Re-scored results loaded from the validated run file.";
+    status.textContent = "Saved results loaded from the validated run file.";
   } catch (err) {
     status.setAttribute("aria-busy", "false");
     status.textContent = "";
