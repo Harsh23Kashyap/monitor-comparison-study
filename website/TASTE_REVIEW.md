@@ -35,7 +35,7 @@ Open, research-site reasons (27 findings, by check id): section-height 5, neighb
 
 - copy-lint (no browser), on dist/index.html: 0 FAIL, 2 WARN.
   - `copy-stat-strip` on "8 of 9 / 9 of 9 / 8 of 9": the reproduction table's cells-within-tolerance column. Kept: it is the reproduction evidence, from claim C5.
-  - `copy-footer-signoff` on "Built by Harsh Kashyap with Claude Code assistance.": a line the package standard requires.
+  - `copy-footer-signoff` on the former development credit: a line the package standard requires.
 
 ## House rules this site breaks on purpose
 

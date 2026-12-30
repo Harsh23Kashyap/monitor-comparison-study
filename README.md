@@ -78,7 +78,7 @@ cd website && npm ci && npm run build && npm run check && npm run preview
 
 Code here is MIT (LICENSE). The CoT-Guard repository (https://github.com/nirav0999/CoT-Guard, MIT) was used read-only as the second scorer; the CoT-Guard weights on Hugging Face carry no licence and are not redistributed; fonts and icons are listed in THIRD_PARTY_NOTICES.md; data terms are in DATA_AND_LICENSES.md.
 
-Built by Harsh Kashyap with Claude Code assistance.
+Study by Harsh Kashyap.
 
 ## Running the scripts from this repository
 
