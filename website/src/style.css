@@ -517,3 +517,12 @@ details[open] summary { margin-bottom: 8px; }
   .case-controls fieldset, .case-controls select { min-width: 0; max-width: 100%; }
   .case-controls .seg span { white-space: normal; }
 }
+
+/* Keep the score column visible when comparison labels wrap. */
+.case-row {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+}
+.case-row > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
