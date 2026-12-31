@@ -508,3 +508,12 @@ details[open] summary { margin-bottom: 8px; }
   #compare .explorer > .case { margin-top: auto; }
   .case-controls .seg span { padding: 0 12px; }
 }
+
+@media (max-width: 639px) {
+  .hero .case-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .hero .case-row .meter { grid-column: 1 / -1; grid-row: 2; }
+  .case-row__name, .case-controls { overflow-wrap: anywhere; }
+  .case-controls { grid-template-columns: minmax(0, 1fr); }
+  .case-controls fieldset, .case-controls select { min-width: 0; max-width: 100%; }
+  .case-controls .seg span { white-space: normal; }
+}
